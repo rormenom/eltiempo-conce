@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T16:00:00-03:00",
+  "actualizado": "2026-12-08T16:03:43-03:00",
   "pronosticos": [
     {
       "fecha": "2026-12-09",
@@ -17,19 +17,25 @@
           "momento": "Mañana",
           "icono": "sol",
           "temp": "13 °C",
-          "detalle": "Fresca, con mínima entre las 5:00 y las 7:00 y un ascenso gradual de temperatura."
+          "detalle": "Fresca, con mínima entre las 5:00 y las 7:00 y un ascenso gradual de temperatura.",
+          "viento": false,
+          "frio": false
         },
         {
           "momento": "Tarde",
           "icono": "parcial",
           "temp": "19 °C",
-          "detalle": "Máxima estable entre las 12:00 y las 17:00, con algunas nubes altas o dispersas hacia media tarde. Viento suroeste/oeste con ráfagas de 38 a 43 km/h entre las 14:00 y las 21:00."
+          "detalle": "Máxima estable entre las 12:00 y las 17:00, con algunas nubes altas o dispersas hacia media tarde. Viento suroeste/oeste con ráfagas de 38 a 43 km/h entre las 14:00 y las 21:00.",
+          "viento": true,
+          "frio": false
         },
         {
           "momento": "Noche",
           "icono": "luna",
           "temp": "15 °C",
-          "detalle": "Completamente despejado, el viento amaina progresivamente y sin probabilidad de lluvia."
+          "detalle": "Completamente despejado, el viento amaina progresivamente y sin probabilidad de lluvia.",
+          "viento": false,
+          "frio": false
         }
       ],
       "texto": "Jornada mayormente despejada y luminosa de principio a fin, con algunas nubes altas o dispersas hacia media tarde. La mañana arrancará fresca con temperaturas mínimas de 13 °C entre las 5:00 y las 7:00, subiendo gradualmente hasta alcanzar una máxima estable de 19 °C entre las 12:00 y las 17:00. El viento del suroeste/oeste cobrará fuerza a partir del mediodía, registrando ráfagas sostenidas de 38 a 43 km/h entre las 14:00 y las 21:00. Hacia la noche el cielo quedará completamente despejado, el viento amainará progresivamente y los termómetros cerrarán en 15 °C sin probabilidad de lluvia.",
