@@ -1,6 +1,46 @@
 {
-  "actualizado": "2026-12-08T16:03:43-03:00",
+  "actualizado": "2026-12-11T00:01:36-03:00",
   "pronosticos": [
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Pronóstico en Concepción para el Viernes 11",
+      "resumen": {
+        "cielo": "lluvia",
+        "estado": "Cubierto, claros al mediodía y chubascos al atardecer",
+        "min": 13,
+        "max": 21,
+        "viento": "Viento norte/noroeste, ráfagas de 35 a 40 km/h (picos de 45 a 49)",
+        "lluvia": "Chubascos débiles, cerca de 1,7 mm"
+      },
+      "tramos": [
+        {
+          "momento": "Mañana",
+          "icono": "nube",
+          "temp": "13 °C",
+          "detalle": "Cielo cubierto en la madrugada y gran parte de la mañana, con mínima entre las 3:00 y las 7:00.",
+          "viento": false,
+          "frio": false
+        },
+        {
+          "momento": "Tarde",
+          "icono": "parcial",
+          "temp": "21 °C",
+          "detalle": "Claros de sol desde el mediodía y máxima cerca de las 14:00. Desde las 18:00, chubascos débiles con probabilidad de tormenta eléctrica aislada entre las 18:00 y las 19:00. Viento norte/noroeste en aumento, con ráfagas de 35 a 40 km/h.",
+          "viento": true,
+          "frio": false
+        },
+        {
+          "momento": "Noche",
+          "icono": "lluvia",
+          "temp": "16 °C",
+          "detalle": "Chubascos débiles, con un acumulado cercano a 1,7 mm en el día. Ráfagas de 35 a 40 km/h, con picos de 45 a 49 km/h hacia el cierre de la jornada.",
+          "viento": true,
+          "frio": false
+        }
+      ],
+      "texto": "La jornada comenzará con cielo cubierto durante la madrugada y gran parte de la mañana, registrando temperaturas mínimas de 13 °C entre las 3:00 y las 7:00. Hacia el mediodía se abrirán algunos claros de sol y la temperatura alcanzará una máxima agradable de 21 °C cerca de las 14:00. A partir de las 18:00 volverá la inestabilidad con chubascos débiles —e incluso probabilidad de tormenta eléctrica aislada entre las 18:00 y las 19:00—, acumulando alrededor de 1.7 mm hacia el final del día. El viento norte/noroeste irá en aumento durante la tarde y la noche, con ráfagas sostenidas de 35 a 40 km/h (pudiendo alcanzar picos de 45 a 49 km/h según los modelos ICON y GFS hacia el cierre de la jornada) y temperaturas nocturnas en torno a los 16 °C.",
+      "hashtags": []
+    },
     {
       "fecha": "2026-12-09",
       "titulo": "Pronóstico en Concepción para el Miércoles 9",
